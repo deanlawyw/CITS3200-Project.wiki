@@ -1,0 +1,21 @@
+Add this to code, at the bottom of <body>
+
+`<!-- The core Firebase JS SDK is always required and must be listed first -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+
+<!-- TODO: Add SDKs for Firebase products that you want to use
+     https://firebase.google.com/docs/web/setup#available-libraries -->
+
+<script>
+  // Your web app's Firebase configuration
+  var firebaseConfig = {
+    apiKey: "AIzaSyDEv5p1mzESf0qKWOLvUalTwoXo3q3-_T0",
+    authDomain: "misinformation-game-test.firebaseapp.com",
+    projectId: "misinformation-game-test",
+    storageBucket: "misinformation-game-test.appspot.com",
+    messagingSenderId: "343659889971",
+    appId: "1:343659889971:web:1a4827a1ee7e9b61b36a46"
+  };
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+</script>`
