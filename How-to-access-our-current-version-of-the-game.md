@@ -1,8 +1,8 @@
-0. If you are not already there you must first navigate to the home page. You can do folling the link [here](https://misinformation-game-group-41.web.app/).
+0. If you are not already there you must first navigate to the home page. You can do following the link [here](https://misinformation-game-group-41.web.app/).
 
 1. On the home page click on the "Game" button on the bottom Center of the screen. 
 
-2. You should find yourself on the game identitfication screen. To proceed you will need to enter an ID. If you do not have an ID you may enter a new one to create a new account.
+2. You should find yourself on the game identitfication screen. To proceed you will need to enter an ID. If you do not have an ID you may enter "0" and press continue.
 
 3. You should now find yourself on the game introduction screen. Read and familiarize yourself with the instructions and then click the "continue" button at the bottom of the screen to proceed.
 
