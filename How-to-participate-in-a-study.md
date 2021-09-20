@@ -4,7 +4,7 @@ When participating in a study you will have five options. These are the "like", 
 * The dislike button will tell everyone that you dislike this post.
 * The skip button will remove the post from your screen but will not tell your followers anything. 
 * The share button will show the post to your followers.
-* The flag button will report the post to the staff of the website. Use this for rulebreaking or dangerious posts.
+* The flag button will report the post. Use this for rulebreaking or dangerious posts.
 
 Each time you react to a post you will likely increase or decrease your followers and credibility. Your followers count represents the number of people following you. The credibility percentage records how credibile you are perceved to be. 
 
