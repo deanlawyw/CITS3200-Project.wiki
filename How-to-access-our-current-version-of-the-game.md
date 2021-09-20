@@ -1,5 +1,4 @@
-0. If you are not already there you must first navigate to the home page. You can do so by clicking the back button untill you reach
-the home page. Alternatively reloading the app should bring you to the home page.
+0. If you are not already there you must first navigate to the home page. You can do folling the link [here](https://misinformation-game-group-41.web.app/).
 
 1. On the home page click on the "Game" button on the bottom Center of the screen. 
 
