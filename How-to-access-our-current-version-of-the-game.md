@@ -1,4 +1,4 @@
-0. If you are not already there you must first navigate to the home page. You can do following the link [here](https://misinformation-game-group-41.web.app/).
+0. If you are not already there you must first navigate to the home page. You can do this by following the link [here](https://misinformation-game-group-41.web.app/).
 
 1. On the home page click on the "Game" button on the bottom Center of the screen. 
 
