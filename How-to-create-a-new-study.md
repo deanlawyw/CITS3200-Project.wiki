@@ -4,4 +4,4 @@
 2. Follow the instructions in the "about" and "overview" tabs at the bottom of the google sheets to configure your study. When you are done ensure that there are no errors in the "overview" tab.
 3. If there are no errors, you can download your study using the File tab at the top right and then hovering over download and then "Microsoft Excel (.xlsx)". This will save the study to a location on your computer. 
 
-To upload the study you have created to the app look at the guide [here](https://github.com/deanlawyw/CITS3200-Project/wiki/How-to-upload-a-study-that-you-created).
+To upload the study you have created to the app see the guide [here](https://github.com/deanlawyw/CITS3200-Project/wiki/How-to-upload-a-study-that-you-created).
