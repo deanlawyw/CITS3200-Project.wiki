@@ -1,1 +1,1 @@
-s
+The studt template may be accessed the study template [here](https://docs.google.com/spreadsheets/d/1JP_3kHtcJC6m4PzwyTixMb8R0gu76tRIbdGcffGsTu0/edit#gid=5219285)
